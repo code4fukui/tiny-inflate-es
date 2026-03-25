@@ -1,21 +1,21 @@
-# tiny-inflate
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
+# tiny-inflate-es
 
-This is a port of Joergen Ibsen's [tiny inflate](https://bitbucket.org/jibsen/tinf) to JavaScript. Minified it is about 3KB, or 1.3KB gzipped. While being very small, it is also reasonably fast (about 30% - 50% slower than [pako](https://github.com/nodeca/pako) on average), and should be good enough for many applications. If you need the absolute best performance, however, you'll need to use a larger library such as pako that contains additional optimizations.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Example
+**Live demo**: https://code4fukui.github.io/tiny-inflate-es/tinf_uncompress.js";/
 
-To use tiny-inflate, you need two things: a buffer of data compressed with deflate, and the decompressed size (often stored in a file header) to allocate your output buffer. Input and output buffers can be either node `Buffer`s, or `Uint8Array`s.
+## Technology Stack
 
-```javascript
-import { tinf_uncompress as inflate } from "https://code4fukui.github.io/tiny-inflate-es/tinf_uncompress.js";
 
-var compressedBuffer = new Uint8Array([ ... ]);
-var decompressedSize = ...;
-var outputBuffer = new Uint8Array(decompressedSize);
+## Installation & Setup
 
-inflate(compressedBuffer, outputBuffer);
-```
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/tiny-inflate-es/tinf_uncompress.js";/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
